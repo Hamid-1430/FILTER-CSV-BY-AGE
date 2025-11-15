@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "lldb",
+            "request": "launch",
+            "name": "Debug",
+            "program": "${workspaceFolder}/main.exe",
+            "args": ["15", "people-with-age.csv", "out.csv"],
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "${defaultBuildTask}"
+        }
+    ]
+}
